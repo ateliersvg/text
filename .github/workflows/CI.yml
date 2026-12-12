@@ -16,12 +16,12 @@ concurrency:
 
 jobs:
   cs:
-    uses: altophp/.github/.github/workflows/CS.yml@main
+    uses: ateliersvg/.github/.github/workflows/CS.yml@main
     with:
       php-version: "8.4"
 
   sa:
-    uses: altophp/.github/.github/workflows/SA.yml@main
+    uses: ateliersvg/.github/.github/workflows/SA.yml@main
     with:
       php-version: "8.4"
 
